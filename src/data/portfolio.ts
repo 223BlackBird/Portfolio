@@ -338,7 +338,7 @@ $ deploy.sh
             client: "Australian Quality Management Platform",
             domain: "Staff, Shift, Pricing & Incident Management",
             role: "Backend Developer → Automation & DevOps",
-            period: "June 2025 — Present",
+            period: "07 January 2025 — 30 September 2026",
             summary:
               "A comprehensive quality-management platform built for an Australian client, spanning staff management, client onboarding, scheduling, shift allocations, pricing models, and incident reporting.",
           },
@@ -440,8 +440,8 @@ $ deploy.sh
         company: "Jittec IT Solutions",
         companyUrl: "",
         location: "Thiruvananthapuram, India",
-        period: "June 2025 — Present",
-        isCurrent: true,
+        period: "07 January 2025 — 30 September 2026",
+        isCurrent: false,
         description:
           "Backend development, database engineering, test automation, and DevOps support for systems.",
         projects: [
@@ -531,7 +531,7 @@ $ deploy.sh
         description: "Show professional experience",
         output: [
           "● Jittec IT Solutions — Backend Developer → Automation & DevOps",
-          "  Period: June 2025 — Present • Thiruvananthapuram, India",
+          "  Period: 07 January 2025 — 30 September 2026 • Thiruvananthapuram, India",
           "  Focus: REST APIs, PostgreSQL schemas, Playwright framework, CI/CD",
           "  Explore timeline: /experience",
         ],

@@ -8,8 +8,10 @@ import { Calendar, MapPin, ArrowRight } from "lucide-react";
 export function ExperienceSnapshot() {
   const { experience } = portfolioData;
   const currentExperiences = experience.items.filter(item => item.isCurrent);
+  const displayedExperiences =
+    currentExperiences.length > 0 ? currentExperiences : experience.items.slice(0, 1);
 
-  if (currentExperiences.length === 0) return null;
+  if (displayedExperiences.length === 0) return null;
 
   return (
     <section className="py-20 md:py-28 border-b border-white/[0.06] bg-[#090a0f] relative">
@@ -39,7 +41,7 @@ export function ExperienceSnapshot() {
         </div>
 
         <div className="space-y-6">
-          {currentExperiences.map((currentExp) => (
+          {displayedExperiences.map((currentExp) => (
             <div
               key={currentExp.id}
               className="p-6 sm:p-8 rounded-2xl bg-[#0e1017]/80 border border-white/[0.08] hover:border-emerald-500/30 transition-all duration-300"
